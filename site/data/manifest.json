@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-19T09:09:47Z",
- "epoch_jd": 2461393.881355927,
+ "generated_at": "2026-12-20T09:18:48Z",
+ "epoch_jd": 2461394.8876237515,
  "agents": [
   {
    "agent": "catalog",
    "source": "https://ssd-api.jpl.nasa.gov/sbdb_query.api",
-   "retrieved_at": "2026-12-19T09:09:10Z",
+   "retrieved_at": "2026-12-20T09:18:12Z",
    "count": 6770,
    "error": null,
-   "seconds": 1.4
+   "seconds": 1.34
   },
   {
    "agent": "ephemeris",
    "source": "JPL DE421",
-   "retrieved_at": "2026-12-19T09:09:09Z",
+   "retrieved_at": "2026-12-20T09:18:10Z",
    "count": 8,
    "error": null,
-   "seconds": 0.04
+   "seconds": 0.06
   },
   {
    "agent": "horizons",
    "source": "https://ssd.jpl.nasa.gov/api/horizons.api",
-   "retrieved_at": "2026-12-19T09:09:27Z",
+   "retrieved_at": "2026-12-20T09:18:27Z",
    "count": 33,
    "error": null,
-   "seconds": 18.11
+   "seconds": 17.27
   },
   {
    "agent": "physical",
    "source": "https://ssd-api.jpl.nasa.gov/sbdb.api",
-   "retrieved_at": "2026-12-19T09:09:40Z",
+   "retrieved_at": "2026-12-20T09:18:41Z",
    "count": 154,
    "error": "1 lookups failed",
-   "seconds": 13.57
+   "seconds": 13.19
   },
   {
    "agent": "imagery",
    "source": "https://images-api.nasa.gov/search",
-   "retrieved_at": "2026-12-19T09:09:47Z",
+   "retrieved_at": "2026-12-20T09:18:48Z",
    "count": 9,
    "error": null,
-   "seconds": 6.1
+   "seconds": 7.05
   }
  ],
  "method": {
